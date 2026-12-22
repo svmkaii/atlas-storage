@@ -1,0 +1,26 @@
+.operation-steps{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 24px;color:var(--text-muted);font-size:0.857143rem}
+.operation-steps li{border:1px solid var(--border);border-radius:7px;padding:7px 10px}
+.operation-steps [aria-current=step]{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
+.official-process{border:1px solid var(--border);border-radius:10px;padding:16px;margin-bottom:20px;background:var(--surface)}
+.official-process p{color:var(--text-secondary);line-height:1.65;margin:12px 0 0}
+.finish-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.prefs-row > select{flex-shrink:0}
+.cleanup-catalog-summary{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:24px 0}
+.cleanup-catalog-summary p{color:var(--text-secondary);margin:0}
+.cleanup-candidate{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:14px;padding:18px 20px;border-bottom:1px solid var(--border);align-items:start}
+.cleanup-candidate:last-child{border-bottom:0}
+.cleanup-candidate input{margin-top:4px;accent-color:var(--accent);width:17px;height:17px}
+.cleanup-candidate h3{font-size:1.0rem;margin:0 0 5px}
+.cleanup-candidate p{color:var(--text-secondary);font-size:0.928571rem;line-height:1.6;margin:8px 0}
+.cleanup-candidate code{display:block;color:var(--text-secondary);font-size:0.857143rem;overflow-wrap:anywhere;line-height:1.5}
+.cleanup-candidate .candidate-size{font-variant-numeric:tabular-nums;white-space:nowrap}
+.cleanup-candidate details{font-size:0.857143rem;color:var(--text-secondary);margin-top:10px}
+.cleanup-candidate summary{cursor:pointer;color:var(--text);padding:5px 0}
+.cleanup-candidate .finish-actions{margin-bottom:0}
+.cleanup-filter-note{font-size:0.857143rem;color:var(--text-secondary);line-height:1.6}
+.recovery-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
+.recovery-summary div{border:1px solid var(--border);padding:12px;border-radius:8px}
+.recovery-summary strong,.recovery-summary span{display:block}
+.recovery-summary span{font-size:0.857143rem;color:var(--text-secondary);margin-bottom:7px}
+.operation-card .operation-meta{font-size:0.857143rem;color:var(--text-secondary);line-height:1.7}
+@media(max-width:720px){.cleanup-candidate{grid-template-columns:20px minmax(0,1fr);padding:16px}.cleanup-candidate .candidate-size{grid-column:2}.recovery-summary{grid-template-columns:1fr}.operation-steps{font-size:0.785714rem}}

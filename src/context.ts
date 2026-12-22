@@ -1,0 +1,5 @@
+import { createContext, useContext } from 'react';
+import type { Capabilities, Category, FileEntry, Page, Preferences, Progress, ScanSummary, Volume } from './lib/types';
+export interface AtlasContext { capabilities:Capabilities;volumes:Volume[];volume:Volume|null;snapshot:ScanSummary|null;loading:boolean;scanning:boolean;progress:Progress|null;preferences:Preferences;setPreferences:(value:Preferences)=>void;selectVolume:(id:string)=>void;startScan:(volume?:Volume)=>Promise<void>;cancelScan:()=>Promise<void>;navigate:(page:Page)=>void;explore:(parent?:string,category?:Category)=>void;query:string;setQuery:(query:string)=>void;parent:string|undefined;category:Category|undefined;setParent:(parent:string|undefined)=>void;setCategory:(category:Category|undefined)=>void;showEntry:(entry:FileEntry)=>void;review:(paths:string[])=>Promise<void>;notify:(message:string,error?:boolean)=>void;revision:number }
+export const Context=createContext<AtlasContext|null>(null);
+export function useAtlas():AtlasContext {const value=useContext(Context);if(!value)throw new Error('Atlas context missing');return value;}
